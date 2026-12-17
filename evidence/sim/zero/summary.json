@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "scope": "MuJoCo simulation only; upright-start balance; no swing-up or physical hardware validation.",
+  "controller": "zero",
+  "episodes": 20,
+  "reset_seeds": [
+    202700,
+    202701,
+    202702,
+    202703,
+    202704,
+    202705,
+    202706,
+    202707,
+    202708,
+    202709,
+    202710,
+    202711,
+    202712,
+    202713,
+    202714,
+    202715,
+    202716,
+    202717,
+    202718,
+    202719
+  ],
+  "reset_scale": 1.0,
+  "step_seconds": 0.01,
+  "max_steps": 500,
+  "cart_limit_m": 0.8,
+  "angle_limit_deg": 35.0,
+  "max_force_n": 20.0,
+  "success_angle_deg": 10.0,
+  "hold_seconds_requested": 5.0,
+  "hold_steps": 500,
+  "success_definition": "Complete the time limit without termination, and end with all three absolute rod angles in the specified band for at least the last hold_steps sampled transitions.",
+  "successes": 0,
+  "success_rate": 0.0,
+  "success_rate_wilson_95": [
+    0.0,
+    0.16112515805281938
+  ],
+  "failure_reasons": {
+    "angle_limit": 20
+  },
+  "mean_survival_seconds": 0.3635,
+  "mean_episode_action_saturation_fraction": 0.0,
+  "dependencies": {
+    "numpy": "2.5.5",
+    "gymnasium": "1.1.1",
+    "mujoco": "3.3.2",
+    "stable-baselines3": "2.6.0",
+    "torch": "2.6.0+cpu",
+    "scipy": "1.18.1"
+  }
+}

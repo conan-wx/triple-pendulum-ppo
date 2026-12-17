@@ -1,0 +1,4 @@
+{"event":"arm","now_s":1,"sample":{"sequence":10,"time_s":1,"sensor_skew_s":0,"observation":[0,0,0,0,0,0,0,0]},"interlocks":{"estop_released":true,"guard_closed":true,"hardware_permit":true,"homed":true},"manual_request":true}
+{"event":"tick","now_s":1.03125,"sample":{"sequence":11,"time_s":1.03125,"sensor_skew_s":0,"observation":[0,0,0,0,0,0,0,0]},"interlocks":{"estop_released":true,"guard_closed":true,"hardware_permit":true,"homed":true},"requested_action":0.5}
+{"event":"tick","now_s":1.0625,"sample":{"sequence":12,"time_s":1.0625,"sensor_skew_s":0,"observation":[0,0,0,0,0,0,0,0]},"interlocks":{"estop_released":false,"guard_closed":true,"hardware_permit":true,"homed":true},"requested_action":0.5}
+{"event":"tick","now_s":1.09375,"sample":{"sequence":13,"time_s":1.09375,"sensor_skew_s":0,"observation":[0,0,0,0,0,0,0,0]},"interlocks":{"estop_released":true,"guard_closed":true,"hardware_permit":true,"homed":true},"requested_action":0.5}

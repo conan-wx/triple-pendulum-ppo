@@ -1,0 +1,56 @@
+<mujoco model="Triple Pendulum on a Cart">
+  <compiler angle="radian" autolimits="true"/>
+  <option gravity="0 0 -9.81" timestep="0.002" integrator="RK4"/>
+  <visual>
+    <global offwidth="960" offheight="540"/>
+    <quality shadowsize="2048"/>
+    <headlight ambient="0.34 0.34 0.34" diffuse="0.62 0.62 0.62" specular="0.15 0.15 0.15"/>
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.20 0.27 0.39" rgb2="0.03 0.05 0.09" width="256" height="768"/>
+    <material name="ground" rgba="0.08 0.12 0.18 1"/>
+    <material name="track" rgba="0.30 0.37 0.47 1"/>
+    <material name="end" rgba="0.90 0.35 0.32 1"/>
+    <material name="cart" rgba="0.86 0.90 0.95 1"/>
+    <material name="pole1" rgba="0.24 0.78 0.98 1"/>
+    <material name="pole2" rgba="0.98 0.74 0.26 1"/>
+    <material name="pole3" rgba="0.74 0.52 0.97 1"/>
+    <material name="pivot" rgba="0.88 0.91 0.95 1"/>
+  </asset>
+  <default>
+    <!-- This 2-D benchmark omits impacts and rod/cart collisions.
+         All three hinges are passive, and the rail endpoints are visual. -->
+    <geom contype="0" conaffinity="0" friction="0 0 0"/>
+  </default>
+  <worldbody>
+    <light pos="0.0 -1.8 2.7" dir="0 0.55 -1"/>
+    <camera name="front" pos="0 -2.65 0.88" xyaxes="1 0 0 0 0.145 1" fovy="35"/>
+    <geom name="floor" type="plane" size="3 3 0.1" material="ground"/>
+    <geom name="rail_base" type="box" pos="0 0 0.047" size="0.86 0.107 0.042" material="track"/>
+    <geom name="rail_left" type="box" pos="-0.80 0 0.104" size="0.009 0.112 0.012" material="end"/>
+    <geom name="rail_right" type="box" pos="0.80 0 0.104" size="0.009 0.112 0.012" material="end"/>
+    <body name="cart" pos="0 0 0.145">
+      <joint name="slider" type="slide" axis="1 0 0" damping="0.07"/>
+      <geom name="cart_block" type="box" size="0.082 0.071 0.037" mass="0.50" material="cart"/>
+      <body name="rod1" pos="0 0 0.043">
+        <joint name="hinge1" type="hinge" axis="0 1 0" damping="0.00035"/>
+        <geom name="pole1" type="capsule" fromto="0 0 0 0 0 0.34" size="0.012" mass="0.075" material="pole1"/>
+        <geom name="pivot1" type="sphere" size="0.018" mass="0" material="pivot"/>
+        <body name="rod2" pos="0 0 0.34">
+          <joint name="hinge2" type="hinge" axis="0 1 0" damping="0.00024"/>
+          <geom name="pole2" type="capsule" fromto="0 0 0 0 0 0.28" size="0.010" mass="0.055" material="pole2"/>
+          <geom name="pivot2" type="sphere" size="0.016" mass="0" material="pivot"/>
+          <body name="rod3" pos="0 0 0.28">
+            <joint name="hinge3" type="hinge" axis="0 1 0" damping="0.00014"/>
+            <geom name="pole3" type="capsule" fromto="0 0 0 0 0 0.22" size="0.008" mass="0.035" material="pole3"/>
+            <geom name="pivot3" type="sphere" size="0.014" mass="0" material="pivot"/>
+            <site name="tip" pos="0 0 0.22" size="0.013" rgba="0.91 0.84 1 1"/>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <motor name="cart_force" joint="slider" gear="20" ctrllimited="true" ctrlrange="-1 1"/>
+  </actuator>
+</mujoco>

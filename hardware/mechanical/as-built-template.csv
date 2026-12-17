@@ -1,0 +1,32 @@
+scope,quantity,units,method to record,value,is reference
+axis,cart positive direction,text,Mark relation to CAD +X and firmware polarity,,NO
+axis,cart-zero and encoder calibration,resolution or counts/mm,Record calibrated zero and repeatability with station ID,,NO
+axis,cart total moving mass,kg,Weigh as installed including moving hardware,,NO
+axis,cart guide friction,N,Record creep speed breakaway force and force versus velocity,,NO
+axis,continuous and peak controllable drive force,N,Record operating constraints and calibrated command-force points,,NO
+axis,drive deadband and saturation,N or units of command,Record sign and loading by sweep direction,,NO
+axis,mechanical stop positions and compressed stops,mm,Report both cart center positions at touch and worst inferred or measured allowable compression,,NO
+axis,soft bounds and endswitch trigger positions,mm,Record both sides with trigger tolerance,,NO
+safety,stop action to cessation of travel,mm and ms,Record the maximum for each condition plus uncertainty and permitted operating range,,NO
+safety,shaft/housing held after sudden command loss,text,Record remaining swing and run-down before safe access; link acceptance evidence,,NO
+safety,minimum installed guard clearances,mm,Record all X Y Z and Y depth plus observed folded interference result,,NO
+link_1,axis center distance,mm,Measure first to second pivot center,,NO
+link_1,complete moving mass,kg,Include local fasteners and sensor components,,NO
+link_1,center of mass from proximal pivot,mm,Measure in link frame and record side-to-side offset if relevant,,NO
+link_1,inertia at proximal pivot,kg*m^2,Record the identification method and uncertainty; convert to COM when needed,,NO
+link_1,hinge friction and backlash,text,Record direction and identified parameters,,NO
+link_2,axis center distance,mm,Measure second to third pivot center,,NO
+link_2,complete moving mass,kg,Include local fasteners and sensor components,,NO
+link_2,center of mass from proximal pivot,mm,Measure in link frame and record side-to-side offset if relevant,,NO
+link_2,inertia at proximal pivot,kg*m^2,Record the identification method and uncertainty; convert to COM when needed,,NO
+link_2,hinge friction and backlash,text,Record direction and identified parameters,,NO
+link_3,proximal axis to tip datum,mm,Measure third pivot center to designated tip datum,,NO
+link_3,complete moving mass,kg,Include local fasteners and sensor components,,NO
+link_3,center of mass from proximal pivot,mm,Measure in link frame and record side-to-side offset if relevant,,NO
+link_3,inertia at proximal pivot,kg*m^2,Record the identification method and uncertainty; convert to COM when needed,,NO
+link_3,hinge friction and backlash,text,Record direction and identified parameters,,NO
+angles,encoder zeros and signs,text,Document all three relative angles and confirm absolute-angle sum convention,,NO
+timing,sensing period and age jitter,ms,Record mean and worst-case deviations traced to time source,,NO
+timing,decision to mechanical response delay,ms,Record distribution and worst-case bounds,,NO
+test,accepted initial state and tolerances,text,Record relative releases and absolute angles by synchronized time,,NO
+test,repeat count and pass count,counts,Record all attempts and link to raw evidence,,NO
