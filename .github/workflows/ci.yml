@@ -27,6 +27,15 @@ jobs:
         run: |
           python -m unittest discover -s tests -v
           python -m unittest discover -s hardware/control -v
+      - name: Reproduce headless baselines
+        run: |
+          python -m scripts.reproduce baseline --output-root runs/ci-baseline
+          python -m scripts.reproduce baseline --output-root runs/ci-baseline --resume
+      - name: Smoke-test the independent swing-up judge
+        run: |
+          python -m scripts.reproduce long --plan
+          python -m pendulum.acceptance --controller zero --scenario nominal --variants 0 --acquire-seconds 0.10 --hold-seconds 0.10 --output-dir runs/ci-acceptance
+          test -s runs/ci-acceptance/summary.json
       - name: Smoke-test training and evaluation entry points
         run: |
           python -m pendulum.train --mode direct --timesteps 256 --n-envs 1 --n-steps 64 --n-epochs 1 --seed 23 --output runs/ci-direct.zip

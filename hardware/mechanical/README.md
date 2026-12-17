@@ -9,6 +9,11 @@
 | [envelope-layout.svg](envelope-layout.svg) | 尺寸总图：X–Z 侧视、Y–Z 端视、行程分层和静态包络。可直接用浏览器打开，也可在矢量编辑器里改标注。 |
 | [reference-assembly.scad](reference-assembly.scad) | 可编辑的 OpenSCAD 布局，用于空间检查。打开后可改长度和名义角度；将 `show_sweep` 设为 `true` 可显示两端极限合并的包络。只表示空间占用，不包括零件公差、工程装配或通过强度审核的结构。 |
 | [bom-preliminary.csv](bom-preliminary.csv) | 机械与保护器件预清单。没有品牌、单价或已采购件；每项有放行条件。 |
+| [R1-quote-and-assembly.md](R1-quote-and-assembly.md) | 推荐版的接口坐标、加工检验、安装顺序、预算和未放行事项。 |
+| [rfq-r1.csv](rfq-r1.csv) | R1 具体型号、数量、原厂图链接和询价前的核对项。 |
+| [interfaces-r1.svg](interfaces-r1.svg) | R1 导轨、传动和小车板孔位的顶视接口图。 |
+| [machining-r1.csv](machining-r1.csv) | 按零件分解的报价毛坯、预定孔位和审查公差。 |
+| [mechanical-budget-r1.csv](mechanical-budget-r1.csv) | 三档机械预算的分项与可复算小计。 |
 | [as-built-template.csv](as-built-template.csv) | 待实物完成后填写的识别量与现场验证记录模板。空值表示未测。 |
 
 ## 基线：先做一个可以当面验证的样机

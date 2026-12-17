@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 810" role="img" aria-labelledby="title">
+<title id="title">R1 rail and drive layout, top view and cart hole pattern</title>
+<defs>
+<style>
+text{font-family:system-ui,sans-serif;font-size:16px;fill:#172b43}
+.h{font-size:32px;font-weight:700}.k{font-size:14px;font-weight:700;letter-spacing:1.3px;fill:#186477}
+.mi{font-size:13px;fill:#3e5571}.dim{stroke:#657b92;fill:none;stroke-width:1.4}.guide{stroke:#9aafbe;fill:none;stroke-dasharray:5 4}
+</style>
+<g id="block">
+ <rect x="-44.6" y="-26.5" width="89.2" height="53" fill="#a9d3da" fill-opacity=".58" stroke="#175e72"/>
+ <g fill="#fafcfc" stroke="#145b73">
+ <circle cx="-19.65" cy="-19.65" r="3.4"/><circle cx="19.65" cy="-19.65" r="3.4"/>
+ <circle cx="-19.65" cy="19.65" r="3.4"/><circle cx="19.65" cy="19.65" r="3.4"/>
+ </g><circle r="2" fill="#145b73"/>
+</g>
+<marker id="dot" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="5" markerHeight="5"><circle cx="4" cy="4" r="2.8" fill="#657b92"/></marker>
+</defs>
+<rect width="1260" height="810" fill="#f6f8fb"/>
+<text x="48" y="42" class="k">R1 · DIMENSION INTERFACES · QUOTATION ONLY</text>
+<text x="48" y="86" class="h">Rail bed, drive and trolley interfaces</text>
+<text x="48" y="115" class="mi">All values in mm. Confirm received parts and mounting drawings before reviewing fabrication release.</text>
+<rect x="48" y="140" width="1164" height="325" rx="12" fill="#fff" stroke="#dce4ed"/>
+<text x="72" y="173" class="k">A · PLAN VIEW (Y EXAGGERATED FOR CLARITY)</text>
+<!-- plan mapping x=595+1.36*x and y=204-1.17*y -->
+<path class="guide" d="M146 204H1044M595 193V429"/>
+<text x="76" y="209" class="mi">Y=0 swing plane</text>
+<rect x="146.2" y="240.3" width="897.6" height="140.4" fill="#eef2f5" stroke="#9eafbe"/>
+<rect x="187" y="268.4" width="816" height="14" fill="#81bbc5" stroke="#266577"/>
+<rect x="187" y="337.9" width="816" height="14" fill="#81bbc5" stroke="#266577"/>
+<path d="M204 275.4H986M204 344.9H986" stroke="#143f55" stroke-width="4" stroke-linecap="round" fill="none" stroke-dasharray="0.1 33.9"/>
+<path class="dim" d="M1005 274.7H1020M1005 345H1020"/>
+<text x="1030" y="279" class="mi">Y=-63 rail</text>
+<text x="1030" y="349" class="mi">Y=-122 rail</text>
+<rect x="513.4" y="258.4" width="163.2" height="107.6" rx="3" fill="#d2eced" fill-opacity=".65" stroke="#256a7b"/>
+<text x="580" y="316" class="mi" text-anchor="middle">Cart at X=0</text>
+<path d="M205.4 388.9H984.6" stroke="#bc794c" stroke-width="3" fill="none"/>
+<g stroke="#bc794c" stroke-width="2" fill="#fff">
+<circle cx="205.4" cy="388.9" r="8"/><circle cx="984.6" cy="388.9" r="8"/>
+</g>
+<path class="dim" d="M205.4 405V418M984.6 405V418M206 413H984" marker-start="url(#dot)" marker-end="url(#dot)"/>
+<text x="595" y="437" class="mi" text-anchor="middle">573 theoretical shaft centers at X=−286.5 / +286.5</text>
+<text x="1030" y="392" class="mi">Y=-158 belt plane</text>
+<text x="1030" y="411" class="mi">Z=24 shaft centers</text>
+<rect x="48" y="485" width="1164" height="247" rx="12" fill="#fff" stroke="#dce4ed"/>
+<text x="72" y="516" class="k">B · CART PLATE INSPECTION PATTERN</text>
+<!-- cart zoom: 1.965 pixel/mm -->
+<rect x="236.1" y="530.6" width="235.8" height="180.8" fill="#f5f8fa" stroke="#899eaf"/>
+<path class="guide" d="M228 621H491M354 525V717"/>
+<use href="#block" x="285.2" y="563"/><use href="#block" x="422.8" y="563"/>
+<use href="#block" x="285.2" y="679"/><use href="#block" x="422.8" y="679"/>
+<circle cx="354" cy="621" r="3" fill="#24495b"/>
+<path class="dim" d="M479 563H531L551 553H580M478 679H535L551 686H580"/>
+<text x="592" y="551">Same 20 × 20 hole pattern in all four blocks</text>
+<text x="592" y="575" class="mi">Rail centerline spacing is 59. Block center X pitch is 70.</text>
+<text x="592" y="614" class="mi">Plate 120 × 92 × 9. Local origin at cart center / Y=-92.5.</text>
+<text x="592" y="635" class="mi">Block centers in local coordinates: (±35, ±29.5).</text>
+<text x="592" y="689">Master clearances / slave transverse adjustment</text>
+<text x="592" y="710" class="mi">Use the hole/slot table and verify screw engagement on the received stack.</text>
+<text x="48" y="763" class="mi">The belt runs behind/below the bed; drive frame, tensioner, anchors, belt clamp and guard are not fabrication-released by this interface sketch.</text>
+<text x="48" y="787" class="mi">Reference view only. Exact plate/shaft/guard geometry requires fit, structural and machine safety review.</text>
+</svg>

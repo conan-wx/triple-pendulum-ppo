@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1330" height="730" viewBox="0 0 1330 730" role="img" aria-label="Electrical connection overview">
+<defs><marker id="blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path fill="#2166a6" d="M0 0v8l8-4z"/></marker><marker id="red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path fill="#b03328" d="M0 0v8l8-4z"/></marker></defs>
+<style>text{font:17px system-ui,sans-serif;fill:#152337}.head{font-size:29px;font-weight:700}.label{font-weight:700}.sub{fill:#43546a}.tag{font-size:14px}.box{fill:#fff;stroke:#b5c4d5;stroke-width:2;rx:12}.power{fill:#fff5f3;stroke:#d6a19b}.sig,.pwr,.gnd{fill:none;stroke-width:2.8}.sig{stroke:#2166a6;marker-end:url(#blue)}.pwr{stroke:#b03328;marker-end:url(#red)}.gnd{stroke:#566779;stroke-dasharray:8 5}</style>
+<rect width="1330" height="730" fill="#f3f7fb"/>
+<text x="38" y="55" class="head">Triple inverted pendulum · low-voltage wiring</text>
+<text x="38" y="83" class="sub">Reference only · pin-level tables in WIRING.md · motor power stays disconnected until lab approval</text>
+<rect class="box" x="38" y="120" width="310" height="146"/>
+<text x="56" y="153" class="label">E0 + E1–E3 · encoder bank</text>
+<text x="56" y="185">E0 Pololu #4882 (Hall A/B)</text>
+<text x="56" y="217">E1–E3 AMT102-V (joint A/B)</text>
+<text x="56" y="247" class="sub">USB 5 V branch; common signal GND</text>
+<rect class="box" x="420" y="120" width="350" height="146"/>
+<text x="440" y="153" class="label">U1 · TI SN74LVC245APW</text>
+<text x="440" y="185">8× 5 V-tolerant A inputs</text>
+<text x="440" y="217">B outputs at 3.3 V · DIR=1 / OE̅=0</text>
+<text x="440" y="247" class="sub">VCC from U0 3V3 · GND shared</text>
+<rect class="box" x="875" y="120" width="416" height="204"/>
+<text x="893" y="153" class="label">U0 · Raspberry Pi Pico H</text>
+<text x="893" y="185">GP2–GP9: Cart, J1, J2, J3 A/B</text>
+<text x="893" y="217">GP10/11/12: EN PWM / PH / SLEEP</text>
+<text x="893" y="249">GP13: FAULT̅ · GP14: key · GP17: zero ref</text>
+<text x="893" y="281">GP15: K feedback · GP16: pulse out</text>
+<text x="893" y="309" class="sub">USB powers logic only</text>
+<path class="sig" d="M348 197h70"/><text x="361" y="182" class="tag">A/B</text>
+<path class="sig" d="M770 197h103"/><text x="781" y="182" class="tag">3.3 V A/B</text>
+<path class="sig" d="M1093 324v85"/><text x="1101" y="360" class="tag">EN / PH / SLEEP</text>
+<path class="sig" d="M1177 409v-84"/><text x="1184" y="382" class="tag">FAULT̅</text>
+<rect class="box power" x="38" y="410" width="245" height="133"/>
+<text x="57" y="445" class="label">P1 · isolated 12 V DC</text>
+<text x="57" y="477">Adjustable current limit</text>
+<text x="57" y="508">Branch fuse at source</text>
+<rect class="box power" x="360" y="410" width="397" height="133"/>
+<text x="378" y="445" class="label">K · independent power cut</text>
+<text x="378" y="477">E-stop, guard, limits, watchdog</text>
+<text x="378" y="509">Manual reset · NO contact · dry feedback</text>
+<rect class="box power" x="875" y="410" width="416" height="133"/>
+<text x="893" y="445" class="label">U2 · Pololu #4036 DRV8876</text>
+<text x="893" y="477">VIN switched · PMODE = 0 · VREF trim</text>
+<text x="893" y="509">OUT1 (red) / OUT2 (black) → M1 #4882</text>
+<path class="pwr" d="M283 474h75"/><text x="295" y="459" class="tag">+12 V</text>
+<path class="pwr" d="M757 474h116"/><text x="769" y="459" class="tag">Switched VIN</text>
+<path class="sig" d="M875 275H710v133"/><text x="721" y="301" class="tag">Heartbeat → isolated watchdog</text>
+<path class="sig" d="M647 410v-79h201v-85h25"/><text x="657" y="352" class="tag">Isolated dry feedback</text>
+<path class="gnd" d="M150 543v70h931v-70"/><path class="gnd" d="M875 306h-54v307"/><circle cx="821" cy="613" r="5" fill="#566779"/>
+<text x="37" y="650" class="sub">Power return routed separately. Join signal GND and motor return at one planned reference near U2.</text>
+<text x="37" y="681" class="sub">Exact connector mapping, current limits and isolation boundaries: WIRING.md. No mains wiring.</text>
+</svg>
