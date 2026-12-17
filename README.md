@@ -4,9 +4,9 @@
 
 ## 作品短片
 
-https://github.com/user-attachments/assets/f1b6ab94-ca0d-4d6c-b94c-e5e4f979c4eb
+[![只推小车，怎么立住三根杆？31 秒无声动画](试验记录/作品讲解/只推小车.webp)](https://raw.githubusercontent.com/conan-wx/triple-pendulum-ppo/main/试验记录/作品讲解/只推小车.mp4)
 
-[下载《三根摆杆怎么立起来》（MP4）](https://raw.githubusercontent.com/conan-wx/triple-pendulum-ppo/main/试验记录/作品讲解/三根摆杆怎么立起来.mp4) · [84 秒仿真原片](https://raw.githubusercontent.com/conan-wx/triple-pendulum-ppo/main/试验记录/外力扰动/三阶倒立摆_外力扰动与恢复_完整1080p.mp4) · [Blender 场景和制作说明](试验记录/作品讲解/README.md) · [五次推力的逐次记录](试验记录/外力扰动/README.md)
+[下载 1080p 无声短片](https://raw.githubusercontent.com/conan-wx/triple-pendulum-ppo/main/试验记录/作品讲解/只推小车.mp4) · [镜头和渲染源码](试验记录/作品讲解/README.md) · [五次推力的逐次记录](试验记录/外力扰动/README.md)
 
 ## 小车怎么接住三根杆
 
