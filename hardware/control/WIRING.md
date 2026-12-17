@@ -18,7 +18,7 @@
 
 原厂资料：[Pico H](https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html)、[40 针编号图](https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf)、[AMT102-V，第 1、3–5 页](https://www.sameskydevices.com/product/resource/amt10-v.pdf)、[TI U1，第 1、3 页及方向真值表](https://www.ti.com/lit/ds/symlink/sn74lvc245a.pdf)、[M1 线色、齿比与尺寸](https://www.pololu.com/product/4882)、[U2 板针脚和限流](https://www.pololu.com/product/4036)、[TI 驱动芯片唤醒与逻辑门限](https://www.ti.com/lit/ds/symlink/drv8876.pdf)。
 
-## J1–J4 编码器接线（八路全部先转电平）
+## 编码器接口（J1–J4，八路先转电平）
 
 U1 DIR 1 脚接 3.3 V；OE̅ 19 脚接逻辑 GND；VCC 20 脚接 Pico **36**（3V3 OUT）；GND 10 脚接 Pico **38** 同一逻辑地。表中 A1/B1 等是 **U1 的端口名**，不是编码器 A/B。
 
@@ -35,7 +35,7 @@ U1 DIR 1 脚接 3.3 V；OE̅ 19 脚接逻辑 GND；VCC 20 脚接 Pico **36**（3
 
 E1–E3 标记 **5V** 接传感器 5 V，**G** 接逻辑 GND，**X**（索引）各自绝缘悬空。E0 蓝线接传感器 5 V，绿线接逻辑 GND。E0 有 1×6、2.54 mm 原厂母头；根据线色做转接，红/黑两根电机线与其余四根信号分出不同接头并做应力释放。传感线保持短、远离动力线和 PWM，屏蔽线按实验室接地方式验查；A/B 在静止时不跳变，固件**无法从无脉冲可靠区分静止与断线**。
 
-## J5 驱动、J6 联锁与供电线
+## 驱动、联锁与供电接口（J5、J6）
 
 | Pico / 外部 | U2 或部件端子 | 接法 |
 |---|---|---|

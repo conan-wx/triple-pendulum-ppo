@@ -1,4 +1,4 @@
-name: Simulation checks
+name: 倒立摆仿真与固件检查
 
 on:
   push:
@@ -19,24 +19,24 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-      - name: Install CPU dependencies
+      - name: 安装 CPU 依赖
         run: |
           python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           python -m pip install -r requirements.txt
-      - name: Run simulation and offline gate tests
+      - name: 运行仿真与离线门控测试
         run: |
           python -m unittest discover -s tests -v
           python -m unittest discover -s hardware/control -v
-      - name: Reproduce headless baselines
+      - name: 复跑无界面基线
         run: |
           python -m scripts.reproduce baseline --output-root runs/ci-baseline
           python -m scripts.reproduce baseline --output-root runs/ci-baseline --resume
-      - name: Smoke-test the independent swing-up judge
+      - name: 检查起摆验收程序
         run: |
           python -m scripts.reproduce long --plan
           python -m pendulum.acceptance --controller zero --scenario nominal --variants 0 --acquire-seconds 0.10 --hold-seconds 0.10 --output-dir runs/ci-acceptance
           test -s runs/ci-acceptance/summary.json
-      - name: Smoke-test training and evaluation entry points
+      - name: 检查训练与评估入口
         run: |
           python -m pendulum.train --mode direct --timesteps 256 --n-envs 1 --n-steps 64 --n-epochs 1 --seed 23 --output runs/ci-direct.zip
           python -m pendulum.train --mode residual --timesteps 256 --n-envs 1 --n-steps 64 --n-epochs 1 --seed 23 --output runs/ci-residual.zip
@@ -44,3 +44,7 @@ jobs:
           python -m pendulum.evaluate --controller ppo --checkpoint runs/ci-residual.zip --episodes 2 --seed 2027 --output-dir runs/ci-eval-residual
           test -s runs/ci-eval-direct/summary.json
           test -s runs/ci-eval-residual/summary.json
+      - name: 核对五次外力扰动与恢复
+        run: |
+          python -m pendulum.disturbance_demo --skip-video --output-dir runs/ci-external-pushes
+          python -c "import json; r=json.load(open('runs/ci-external-pushes/external-pushes.json')); assert r['configuration_passed'] and len(r['pulses']) == 5 and r['final_strict_bounded_seconds_after_last_push'] > 60"

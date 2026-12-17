@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1460" height="1030" viewBox="0 0 1460 1030" role="img" aria-labelledby="title desc">
-<title id="title">Triple-link inverted pendulum: concept envelope</title>
-<desc id="desc">Dimensioned side elevation and schematic end view. The capsule is a conservative static sweep of three passive links. Reference only, not for manufacturing.</desc>
+<title id="title">三阶倒立摆的机械包络</title>
+<desc id="desc">侧视图和端视图。阴影表示三根被动摆杆的静态扫掠范围。仅供参考，不能直接用于加工。</desc>
 <defs>
   <marker id="arrow" viewBox="0 0 7 7" refX="6" refY="3.5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L7 3.5 0 7Z" fill="#43556b"/></marker>
   <style>
-    text{font-family:system-ui,sans-serif;font-size:16px;fill:#172b43}
+    text{font-family:"Noto Sans CJK SC","Microsoft YaHei",system-ui,sans-serif;font-size:16px;fill:#172b43}
     .h1{font-weight:700;font-size:35px;letter-spacing:-.4px}
     .k{font-weight:700;font-size:14px;letter-spacing:2.1px;fill:#266878}
     .sub{font-weight:600;font-size:19px}.small{font-size:14px;fill:#3e5571}.tiny{font-size:12px;fill:#3e5571}
@@ -14,19 +14,19 @@
   </style>
 </defs>
 <rect width="1460" height="1030" fill="#f6f8fa"/>
-<text x="52" y="50" class="k">REFERENCE DRAWING / MECHANICAL / REV A</text>
-<text x="52" y="96" class="h1">Triple-link inverted pendulum</text>
-<text x="54" y="128" class="small">Side elevation · Units: mm · All values provisional · Do not scale or use for manufacture</text>
+<text x="52" y="50" class="k">机械参考图　A 版</text>
+<text x="52" y="96" class="h1">三阶倒立摆机械包络</text>
+<text x="54" y="128" class="small">侧视图｜单位：毫米｜尺寸待复核，不得量图加工</text>
 <rect x="52" y="150" width="1134" height="786" rx="14" fill="white" stroke="#dce4ed"/>
-<text x="77" y="174" class="tiny">A · ALONG JOINT AXES (X–Z)</text>
+<text x="77" y="174" class="tiny">图一　沿关节轴方向看（X–Z）</text>
 <rect x="88" y="192" width="1020" height="675" fill="#f9fbfd" stroke="#172b43" stroke-width="2.4"/>
 <!-- Axes: x screen = 598 + .75x; z screen = 867 - .75z. -->
 <!-- Capsule endpoints x +/-230, center Z455, static radius 410. -->
 <path d="M425.5 218.25H770.5a307.5 307.5 0 0 1 0 615H425.5a307.5 307.5 0 0 1 0-615Z" fill="#eaf5f5" fill-opacity=".75" stroke="#55a7ac" stroke-width="1.6" stroke-dasharray="7 6"/>
 <path d="M425.5 525.75H770.5" stroke="#55a7ac" stroke-width="1" stroke-dasharray="4 5"/>
 <path d="M598 196V864" stroke="#aab6c2" stroke-width="1" stroke-dasharray="5 6"/>
-<text x="129" y="297" class="caption">Static link sweep</text>
-<text x="129" y="320" class="small">Measured hardware can enlarge the envelope.</text>
+<text x="129" y="297" class="caption">摆杆静态包络</text>
+<text x="129" y="320" class="small">装配后的扫掠范围以实测为准。</text>
 <text x="129" y="342" class="small">R = 160 + 130 + 100 + 20 = 410</text>
 <path d="M320 304L389 219" class="ext"/>
 <!-- Rail is behind the links in Y. -->
@@ -34,8 +34,8 @@
 <path d="M351 840H845" stroke="#6d91a5" stroke-width="4"/>
 <rect x="553" y="793" width="90" height="24" rx="2" fill="#26748a"/>
 <path d="M585 793V527H598" stroke="#26748a" stroke-width="17" fill="none"/>
-<text x="617" y="687" class="small">Offset column</text>
-<text x="617" y="708" class="tiny">Behind swing plane</text>
+<text x="617" y="687" class="small">偏置立柱</text>
+<text x="617" y="708" class="tiny">位于摆动平面后方</text>
 <path d="M613 691L592 691" class="ext"/>
 <path d="M598 525.75L598 405.75" stroke="#2b99ab" stroke-width="14" stroke-linecap="round"/>
 <path d="M598 405.75L598 308.25" stroke="#3aa881" stroke-width="14" stroke-linecap="round"/>
@@ -57,17 +57,17 @@
 <rect x="372" y="807" width="8.5" height="28" rx="2" fill="#ad483d"/>
 <rect x="815.5" y="807" width="8.5" height="28" rx="2" fill="#ad483d"/>
 <path d="M533 779H663M463 781H530M666 781H734" class="ext"/>
-<text x="672" y="772" class="tiny" text-anchor="middle">Cart-center range: ±180</text>
+<text x="672" y="772" class="tiny" text-anchor="middle">小车中心行程：±180</text>
 <g class="ext"><path d="M88 885V910M1108 885V910M1113 192H1150M1113 867H1150M328 525.75H396M328 867H347"/></g>
 <g class="dim"><path d="M91 904H1105M1144 195V864M331 867V528.75"/></g>
-<text x="598" y="897" class="sub" text-anchor="middle">1360 clear inside</text>
-<text transform="translate(1168 530) rotate(-90)" class="sub" text-anchor="middle">900 clear inside</text>
-<text transform="translate(317 694) rotate(-90)" class="small" text-anchor="middle">455 base joint to floor</text>
+<text x="598" y="897" class="sub" text-anchor="middle">罩内净宽 1360</text>
+<text transform="translate(1168 530) rotate(-90)" class="sub" text-anchor="middle">罩内净高 900</text>
+<text transform="translate(317 694) rotate(-90)" class="small" text-anchor="middle">首关节离底面 455</text>
 <path d="M132 823V778M132 823H178" class="axis"/>
 <text x="118" y="779" class="small">Z</text><text x="181" y="830" class="small">X</text>
 <rect x="1205" y="150" width="204" height="786" rx="14" fill="white" stroke="#dce4ed"/>
-<text x="1224" y="177" class="tiny">B · END VIEW (Y–Z)</text>
-<text x="1224" y="198" class="tiny">Schematic, not to scale</text>
+<text x="1224" y="177" class="tiny">图二　端视图（Y–Z）</text>
+<text x="1224" y="198" class="tiny">示意图，非按比例</text>
 <rect x="1230" y="225" width="155" height="201" fill="#f9fbfd" stroke="#172b43" stroke-width="1.4"/>
 <path d="M1308 235V421" stroke="#b5c1cb" stroke-dasharray="4 4" stroke-width="1"/>
 <path d="M1308 335V262" stroke="#2b99ab" stroke-width="7" stroke-linecap="round"/>
@@ -75,23 +75,23 @@
 <path d="M1242 408H1292" stroke="#6d91a5" stroke-width="5"/>
 <path d="M1247 417V408M1289 417V408" stroke="#6d91a5" stroke-width="3"/>
 <circle cx="1308" cy="335" r="4" fill="#172b43"/>
-<text x="1334" y="313" class="tiny">Link</text><text x="1334" y="330" class="tiny">plane</text>
+<text x="1334" y="313" class="tiny">摆动</text><text x="1334" y="330" class="tiny">平面</text>
 <path d="M1318 320H1330" class="ext"/>
 <path d="M1230 430V451M1385 430V451" class="ext"/>
 <path d="M1233 446H1382" class="dim"/>
-<text x="1307" y="468" class="small" text-anchor="middle">350 clear inside</text>
-<text x="1224" y="521" class="k">CART CENTER</text>
-<circle cx="1230" cy="549" r="5" fill="#167f94"/><text x="1243" y="554" class="small">±180 software</text>
-<circle cx="1230" cy="577" r="5" fill="#b77523"/><text x="1243" y="582" class="small">±205 switches</text>
-<circle cx="1230" cy="605" r="5" fill="#ad483d"/><text x="1243" y="610" class="small">±230 hard stops</text>
-<text x="1224" y="651" class="tiny">Stop faces: x = ±290</text>
-<text x="1224" y="669" class="tiny">Cart pad half-span: 60</text>
-<text x="1224" y="723" class="k">STATIC GAPS</text>
-<text x="1224" y="751" class="small">Sides 40 · Floor 45</text>
-<text x="1224" y="776" class="small">Ceiling 35</text>
-<text x="1224" y="818" class="tiny">No allowance for stop</text>
-<text x="1224" y="837" class="tiny">compression, deflection,</text>
-<text x="1224" y="856" class="tiny">or assembly variation.</text>
-<text x="53" y="971" class="small">The diagram compares space claims only. Verify full folded sweep, overhang, collision clearance, and stopping distance on the assembled rig.</text>
-<text x="53" y="997" class="small">An anchored, engineered guard and independently validated stop/isolator are prerequisites. No hardware has been purchased or tested.</text>
+<text x="1307" y="468" class="small" text-anchor="middle">罩内净深 350</text>
+<text x="1224" y="521" class="k">小车中心位置</text>
+<circle cx="1230" cy="549" r="5" fill="#167f94"/><text x="1243" y="554" class="small">软件行程 ±180</text>
+<circle cx="1230" cy="577" r="5" fill="#b77523"/><text x="1243" y="582" class="small">端位开关 ±205</text>
+<circle cx="1230" cy="605" r="5" fill="#ad483d"/><text x="1243" y="610" class="small">机械止挡 ±230</text>
+<text x="1224" y="651" class="tiny">止挡接触面 X=±290</text>
+<text x="1224" y="669" class="tiny">小车碰块半跨 60</text>
+<text x="1224" y="723" class="k">静态间隙</text>
+<text x="1224" y="751" class="small">两侧 40，底部 45</text>
+<text x="1224" y="776" class="small">顶部 35</text>
+<text x="1224" y="818" class="tiny">未计止挡压缩、</text>
+<text x="1224" y="837" class="tiny">结构挠曲和</text>
+<text x="1224" y="856" class="tiny">装配误差。</text>
+<text x="53" y="971" class="small">此图只校核静态空间。装配后复核摆杆折叠、悬伸、碰撞间隙和停止距离。</text>
+<text x="53" y="997" class="small">上电前须固定护罩，独立验证停机与能量隔离。尚未采购或实测。</text>
 </svg>

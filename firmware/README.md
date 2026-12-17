@@ -1,4 +1,4 @@
-# Pico H 固件（仅工程参考，尚未刷写）
+# 台架控制板固件（未刷写）
 
 这是真实 RP2040 的 GPIO/IRQ、定时器、PWM、USB CDC 和看门狗源代码。默认镜像**只读遥测，不能驱动电机**：CMake 的 `TD_BENCH_JOG=OFF`，且 `calibration.h` 的 `TD_VERIFIED_CALIBRATION=0`。即使收到 `ARM`，也不会升高 SLEEP、输出非零 PWM 或驱动外部监测心跳。板还未接入、时延未实测、装配/认证未做。详见[针脚、设备、线束与动力隔离](../hardware/control/WIRING.md)。
 

@@ -1,6 +1,6 @@
 # 自然下垂起摆：仿真验收记录
 
-这里记录的是 MuJoCo 仿真。请勿将轨迹回放、CAD 图或控制器代码当作实机闭环证据。
+这里记录的是 MuJoCo 仿真。[有横向推力的演示另列](../disturbance/README.md)。请勿将轨迹回放、CAD 图或控制器代码当作实机闭环证据。
 
 [完整 68 秒仿真回放](tvlqr-swingup-direct-ppo-hold-uncut-full.mp4) · [低分辨率版](tvlqr-swingup-direct-ppo-hold-uncut-compact.mp4)
 

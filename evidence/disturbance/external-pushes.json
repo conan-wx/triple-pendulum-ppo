@@ -1,0 +1,83 @@
+{
+  "scope": "one deterministic MuJoCo simulation, not physical hardware",
+  "architecture": "nominal planned swing-up + TVLQR tracking + direct PPO hold",
+  "method": "force pulses through MuJoCo xfrc_applied, world X force at cart COM; no state edits",
+  "nominal_other_perturbations": "friction unchanged; no added delay or observation noise",
+  "control_dt_s": 0.01,
+  "integration_dt_s": 0.002,
+  "reset_seed": 340001,
+  "reset_state": [
+    0.0,
+    3.141592653589793,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "planned_output_duration_s": 84.0,
+  "simulated_seconds": 84.0,
+  "capture_s": 4.8,
+  "terminal_ppo_seconds": 79.2,
+  "cart_peak_abs_m_10ms_samples": 0.4143384414446884,
+  "controls_peak_abs_n_10ms_samples": 18.771709203720093,
+  "recovery_rule": "After release, first entry into all three within ±5 deg that is confirmed by >=1 s at every 2 ms integration interval (entry rounded conservatively to 10 ms).",
+  "final_strict_bounded_seconds_after_last_push": 63.284,
+  "failure": null,
+  "pulses": [
+    {
+      "start_s": 7.0,
+      "duration_s": 0.28,
+      "external_force_n": 8.0,
+      "commanded_impulse_n_s": 2.24,
+      "integrated_applied_impulse_n_s": 2.24,
+      "angle_peak_deg_10ms_samples": 5.178151153401791,
+      "cart_peak_abs_m_10ms_samples": 0.12340464467716425,
+      "recovery_after_release_s_10ms": 0.24
+    },
+    {
+      "start_s": 10.0,
+      "duration_s": 0.3,
+      "external_force_n": -9.0,
+      "commanded_impulse_n_s": -2.6999999999999997,
+      "integrated_applied_impulse_n_s": -2.7,
+      "angle_peak_deg_10ms_samples": 7.457178411044054,
+      "cart_peak_abs_m_10ms_samples": 0.13356560033011008,
+      "recovery_after_release_s_10ms": 0.32
+    },
+    {
+      "start_s": 13.0,
+      "duration_s": 0.25,
+      "external_force_n": 10.0,
+      "commanded_impulse_n_s": 2.5,
+      "integrated_applied_impulse_n_s": 2.5,
+      "angle_peak_deg_10ms_samples": 8.065081030713952,
+      "cart_peak_abs_m_10ms_samples": 0.15875684930164305,
+      "recovery_after_release_s_10ms": 0.36
+    },
+    {
+      "start_s": 16.0,
+      "duration_s": 0.34,
+      "external_force_n": -11.0,
+      "commanded_impulse_n_s": -3.74,
+      "integrated_applied_impulse_n_s": -3.74,
+      "angle_peak_deg_10ms_samples": 9.694306438748802,
+      "cart_peak_abs_m_10ms_samples": 0.15374352406351888,
+      "recovery_after_release_s_10ms": 0.35
+    },
+    {
+      "start_s": 19.0,
+      "duration_s": 0.4,
+      "external_force_n": 12.0,
+      "commanded_impulse_n_s": 4.800000000000001,
+      "integrated_applied_impulse_n_s": 4.8,
+      "angle_peak_deg_10ms_samples": 11.515699367465626,
+      "cart_peak_abs_m_10ms_samples": 0.26504601073863193,
+      "recovery_after_release_s_10ms": 1.32
+    }
+  ],
+  "plan_sha256": "64423a950566f6263c37a7847d1c9f51946181305c8a5b65d71b4ece5c6039f4",
+  "terminal_policy_sha256": "85633d6fe70283f284d493f19696edaf4343466c6849d0f308a11b68c40b6cbd",
+  "configuration_passed": true
+}
