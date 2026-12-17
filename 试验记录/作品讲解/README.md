@@ -1,4 +1,4 @@
-# 只推小车，怎么立住三根杆？
+# 三阶倒立摆短片
 
 [下载 1080p 无声短片](https://raw.githubusercontent.com/conan-wx/triple-pendulum-ppo/main/试验记录/作品讲解/只推小车.mp4)
 
