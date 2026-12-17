@@ -1,4 +1,4 @@
-# Python
+# Python 缓存和构建文件
 __pycache__/
 *.py[cod]
 *.egg-info/
@@ -12,19 +12,19 @@ dist/
 .venv/
 venv/
 
-# Local generated runs and logs
+# 本地运行结果与日志
 /runs/
 /outputs/
 /checkpoints/
 /tensorboard/
 *.log
 
-# Local configuration and credentials
+# 本地配置和凭据
 .env
 .env.*
 !.env.example
 
-# Editors and OS
+# 编辑器和操作系统文件
 .DS_Store
 Thumbs.db
 .vscode/

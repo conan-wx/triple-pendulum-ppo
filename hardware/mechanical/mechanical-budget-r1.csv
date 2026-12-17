@@ -1,7 +1,0 @@
-currency,as_of,category,reuse_low,reuse_high,R1_low,R1_high,enhanced_low,enhanced_high,notes
-CNY,2026-12-17,bed and outsourced structure,150,350,550,1000,1200,2300,"Reuse presupposes reviewed existing lab bench and stock; enhanced includes outsourced inspection and additional fixture machining."
-CNY,2026-12-17,matching rails and blocks,150,350,500,900,800,1500,"Lowest tier reuse known matched rail assemblies; no claim cheap clone meets the reference drawing. Enhanced precision class to be purchased as matched set."
-CNY,2026-12-17,belt drive and spindle materials,350,750,650,1250,1000,1700,"No motor/drive electronics included; if low tier reuses wrong-profile stock it is not an acceptable substitute."
-CNY,2026-12-17,links bearings fasteners,120,240,350,700,700,1300,"Lowest tier assumes access to lab fabrication and inspection tools; labor difference is not included."
-CNY,2026-12-17,mechanical guard stop hardware,200,300,700,1400,1500,3000,"In low tier only proves cost if a suitable reviewed enclosure/anchorage already exists. Otherwise budget at least an independent guard."
-CNY,2026-12-17,mechanical subtotal,970,1990,2750,5250,5200,9800,"Planning ranges only; no China delivered billing quotations, motor/sensors/control/electrical safeguarding, tax shipping design labor and measurement instruments excluded."

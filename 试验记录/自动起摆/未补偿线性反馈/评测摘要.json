@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "scope": "MuJoCo only: automatic swing-up from exact/seeded hanging rest and sampled upright hold.",
+  "controller": "tracker",
+  "checkpoint": "runs/自动起摆/seed0.npz",
+  "checkpoint_sha256": "64423a950566f6263c37a7847d1c9f51946181305c8a5b65d71b4ece5c6039f4",
+  "request": {
+    "acquire_seconds_max": 15.0,
+    "hold_seconds_min": 65.0,
+    "angle_limit_deg_abs": 10.0,
+    "control_period_s": 0.01,
+    "integrator_timestep_s": 0.002,
+    "step_cap": 8000,
+    "required_consecutive_intervals": 6500,
+    "reset_seeds_and_scales": [
+      [
+        "exact_hanging_rest",
+        311100,
+        0.0
+      ],
+      [
+        "seeded_hanging_rest",
+        311101,
+        1.0
+      ],
+      [
+        "seeded_hanging_rest",
+        311102,
+        1.0
+      ],
+      [
+        "seeded_hanging_rest",
+        311103,
+        1.0
+      ],
+      [
+        "seeded_hanging_rest",
+        311104,
+        1.0
+      ],
+      [
+        "seeded_hanging_rest",
+        311105,
+        1.0
+      ],
+      [
+        "seeded_hanging_rest",
+        311106,
+        1.0
+      ],
+      [
+        "seeded_hanging_rest",
+        311107,
+        1.0
+      ],
+      [
+        "seeded_hanging_rest",
+        311108,
+        1.0
+      ]
+    ],
+    "starts": "Exact zero-velocity downward configuration, plus seeded small position-only offsets.",
+    "success_rule": "A valid run acquires by the deadline and remains in bounds and within the absolute angle band at every control sample and every intervening integrator sample for at least the hold period."
+  },
+  "scenarios": {
+    "nominal": {
+      "configuration": {
+        "cart_friction_scale": 1.0,
+        "hinge_friction_scale": 1.0,
+        "action_delay_steps": 0,
+        "observation_noise_std": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "actual_dof_damping": [
+        0.07,
+        0.00035,
+        0.00024,
+        0.00014
+      ],
+      "actual_dof_frictionloss": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cart_limit_m": 0.8,
+      "action_delay_s": 0.0,
+      "exact_hanging_rest": {
+        "scenario": "nominal",
+        "start": "exact_hanging_rest",
+        "seed": 311100,
+        "reset_scale": 0.0,
+        "success": 1,
+        "result": "passed",
+        "steps": 6797,
+        "elapsed_seconds": 67.97,
+        "first_in_band_seconds": 2.97,
+        "acquisition_seconds": 2.97,
+        "longest_contiguous_sampled_seconds": 65.0,
+        "cart_peak_abs_m": 0.4143384414446884,
+        "applied_action_saturation_fraction": 0.0,
+        "initial_x_m": -0.0,
+        "initial_q1_rad": 3.141592653589793,
+        "initial_q2_rad": 0.0,
+        "initial_q3_rad": 0.0,
+        "initial_dx_m_s": 0.0,
+        "initial_dq1_rad_s": 0.0,
+        "initial_dq2_rad_s": 0.0,
+        "initial_dq3_rad_s": 0.0
+      },
+      "seeded_hanging_rest": {
+        "successes": 8,
+        "trials": 8,
+        "success_rate": 1.0,
+        "wilson_95": [
+          0.6755924351161198,
+          1.0
+        ],
+        "results": {
+          "passed": 8
+        }
+      }
+    },
+    "friction": {
+      "configuration": {
+        "cart_friction_scale": 1.5,
+        "hinge_friction_scale": 1.5,
+        "action_delay_steps": 0,
+        "observation_noise_std": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "actual_dof_damping": [
+        0.10500000000000001,
+        0.000525,
+        0.00036,
+        0.00020999999999999998
+      ],
+      "actual_dof_frictionloss": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cart_limit_m": 0.8,
+      "action_delay_s": 0.0,
+      "exact_hanging_rest": {
+        "scenario": "friction",
+        "start": "exact_hanging_rest",
+        "seed": 311100,
+        "reset_scale": 0.0,
+        "success": 1,
+        "result": "passed",
+        "steps": 6797,
+        "elapsed_seconds": 67.97,
+        "first_in_band_seconds": 2.97,
+        "acquisition_seconds": 2.97,
+        "longest_contiguous_sampled_seconds": 65.0,
+        "cart_peak_abs_m": 0.4144446240564976,
+        "applied_action_saturation_fraction": 0.0,
+        "initial_x_m": -0.0,
+        "initial_q1_rad": 3.141592653589793,
+        "initial_q2_rad": 0.0,
+        "initial_q3_rad": 0.0,
+        "initial_dx_m_s": 0.0,
+        "initial_dq1_rad_s": 0.0,
+        "initial_dq2_rad_s": 0.0,
+        "initial_dq3_rad_s": 0.0
+      },
+      "seeded_hanging_rest": {
+        "successes": 8,
+        "trials": 8,
+        "success_rate": 1.0,
+        "wilson_95": [
+          0.6755924351161198,
+          1.0
+        ],
+        "results": {
+          "passed": 8
+        }
+      }
+    },
+    "latency": {
+      "configuration": {
+        "cart_friction_scale": 1.0,
+        "hinge_friction_scale": 1.0,
+        "action_delay_steps": 2,
+        "observation_noise_std": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "actual_dof_damping": [
+        0.07,
+        0.00035,
+        0.00024,
+        0.00014
+      ],
+      "actual_dof_frictionloss": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cart_limit_m": 0.8,
+      "action_delay_s": 0.02,
+      "exact_hanging_rest": {
+        "scenario": "latency",
+        "start": "exact_hanging_rest",
+        "seed": 311100,
+        "reset_scale": 0.0,
+        "success": 0,
+        "result": "track_limit",
+        "steps": 295,
+        "elapsed_seconds": 2.95,
+        "first_in_band_seconds": null,
+        "acquisition_seconds": null,
+        "longest_contiguous_sampled_seconds": 0.0,
+        "cart_peak_abs_m": 0.8019977143828128,
+        "applied_action_saturation_fraction": 0.8203389830508474,
+        "initial_x_m": -0.0,
+        "initial_q1_rad": 3.141592653589793,
+        "initial_q2_rad": 0.0,
+        "initial_q3_rad": 0.0,
+        "initial_dx_m_s": 0.0,
+        "initial_dq1_rad_s": 0.0,
+        "initial_dq2_rad_s": 0.0,
+        "initial_dq3_rad_s": 0.0
+      },
+      "seeded_hanging_rest": {
+        "successes": 0,
+        "trials": 8,
+        "success_rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.32440756488388023
+        ],
+        "results": {
+          "track_limit": 8
+        }
+      }
+    },
+    "noise": {
+      "configuration": {
+        "cart_friction_scale": 1.0,
+        "hinge_friction_scale": 1.0,
+        "action_delay_steps": 0,
+        "observation_noise_std": [
+          0.0005,
+          0.0017453292519943296,
+          0.0017453292519943296,
+          0.0017453292519943296,
+          0.005,
+          0.008726646259971648,
+          0.008726646259971648,
+          0.008726646259971648
+        ]
+      },
+      "actual_dof_damping": [
+        0.07,
+        0.00035,
+        0.00024,
+        0.00014
+      ],
+      "actual_dof_frictionloss": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cart_limit_m": 0.8,
+      "action_delay_s": 0.0,
+      "exact_hanging_rest": {
+        "scenario": "noise",
+        "start": "exact_hanging_rest",
+        "seed": 311100,
+        "reset_scale": 0.0,
+        "success": 1,
+        "result": "passed",
+        "steps": 6796,
+        "elapsed_seconds": 67.96000000000001,
+        "first_in_band_seconds": 2.96,
+        "acquisition_seconds": 2.96,
+        "longest_contiguous_sampled_seconds": 65.0,
+        "cart_peak_abs_m": 0.41394500621066554,
+        "applied_action_saturation_fraction": 0.0022071806945261918,
+        "initial_x_m": -0.0,
+        "initial_q1_rad": 3.141592653589793,
+        "initial_q2_rad": 0.0,
+        "initial_q3_rad": 0.0,
+        "initial_dx_m_s": 0.0,
+        "initial_dq1_rad_s": 0.0,
+        "initial_dq2_rad_s": 0.0,
+        "initial_dq3_rad_s": 0.0
+      },
+      "seeded_hanging_rest": {
+        "successes": 8,
+        "trials": 8,
+        "success_rate": 1.0,
+        "wilson_95": [
+          0.6755924351161198,
+          1.0
+        ],
+        "results": {
+          "passed": 8
+        }
+      }
+    },
+    "combined": {
+      "configuration": {
+        "cart_friction_scale": 1.5,
+        "hinge_friction_scale": 1.5,
+        "action_delay_steps": 2,
+        "observation_noise_std": [
+          0.0005,
+          0.0017453292519943296,
+          0.0017453292519943296,
+          0.0017453292519943296,
+          0.005,
+          0.008726646259971648,
+          0.008726646259971648,
+          0.008726646259971648
+        ]
+      },
+      "actual_dof_damping": [
+        0.10500000000000001,
+        0.000525,
+        0.00036,
+        0.00020999999999999998
+      ],
+      "actual_dof_frictionloss": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cart_limit_m": 0.8,
+      "action_delay_s": 0.02,
+      "exact_hanging_rest": {
+        "scenario": "combined",
+        "start": "exact_hanging_rest",
+        "seed": 311100,
+        "reset_scale": 0.0,
+        "success": 0,
+        "result": "track_limit",
+        "steps": 293,
+        "elapsed_seconds": 2.93,
+        "first_in_band_seconds": null,
+        "acquisition_seconds": null,
+        "longest_contiguous_sampled_seconds": 0.0,
+        "cart_peak_abs_m": 0.8159872862734004,
+        "applied_action_saturation_fraction": 0.8088737201365188,
+        "initial_x_m": -0.0,
+        "initial_q1_rad": 3.141592653589793,
+        "initial_q2_rad": 0.0,
+        "initial_q3_rad": 0.0,
+        "initial_dx_m_s": 0.0,
+        "initial_dq1_rad_s": 0.0,
+        "initial_dq2_rad_s": 0.0,
+        "initial_dq3_rad_s": 0.0
+      },
+      "seeded_hanging_rest": {
+        "successes": 0,
+        "trials": 8,
+        "success_rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.32440756488388023
+        ],
+        "results": {
+          "track_limit": 8
+        }
+      }
+    }
+  },
+  "dependencies": {
+    "numpy": "2.5.5",
+    "gymnasium": "1.1.1",
+    "mujoco": "3.3.2",
+    "stable-baselines3": "2.6.0",
+    "torch": "2.6.0+cpu",
+    "scipy": "1.18.1"
+  }
+}
